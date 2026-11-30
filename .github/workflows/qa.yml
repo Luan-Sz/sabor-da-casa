@@ -1,0 +1,26 @@
+name: QA - testes funcionais
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Dependencias de teste
+        run: pip install -r qa/requirements-qa.txt
+      - name: Chromium para Playwright
+        run: python -m playwright install --with-deps chromium
+      - name: Executar 12 testes funcionais
+        run: python -m unittest discover -s qa/tests -v
