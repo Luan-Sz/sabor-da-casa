@@ -13,6 +13,10 @@ Front-end desenvolvido para o trabalho da faculdade, com consulta de mesas e cad
 - Cadastro de pedidos com itens, quantidades e observações.
 - Validação dos campos e atualização da situação da mesa na tela.
 
+## Testes e qualidade
+
+Além das funcionalidades do front-end, o repositório inclui uma [pasta de QA](qa/README.md) com plano de testes, 12 cenários automatizados com Playwright, relatório de execução e registro de um achado de usabilidade.
+
 ## Como executar
 
 1. Baixe o projeto pelo botão **Code > Download ZIP** ou clone o repositório.
