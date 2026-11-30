@@ -23,3 +23,7 @@ A exploração de troca de mesa com rascunho pendente identificou um **risco de 
 
 ## Limitações
 A suíte não mede cobertura total de código nem substitui testes exploratórios com usuários reais, acessibilidade aprofundada, validação em múltiplos navegadores ou testes de produção. Uma primeira tentativa de navegação direta foi bloqueada pela política do ambiente; a execução válida utilizou conteúdo local em memória.
+
+## Validação independente no GitHub Actions
+
+A suíte também executou em runner do GitHub Actions com **12 testes aprovados** em 30/11/2026 (Ubuntu 24.04, Python 3.13, Chromium). A execução ocorreu sem falhas de teste. [Consultar execução e logs](https://github.com/Luan-Sz/sabor-da-casa/actions/runs/46487684003).
